@@ -40,4 +40,4 @@
 
 [문의하기](https://log-reader.upixy.workers.dev/#share/ask)
 
-만든 곳 [오르디아 라위파움](https://studio.upixy.workers.dev)
+만든 곳 [Ordia Ruipaum](https://studio.upixy.workers.dev)
